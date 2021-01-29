@@ -1,1 +1,1 @@
-.
+.Dijkstra: este es un algorito el cual calcula la ruta más corta de un nodo a otro, esta ruta es la que posee el menor costo dentro del grafo. Para realizar esto se escoge un nodo inicial y un nodo a llegar, a partir del nodo inicial se compara el valor de ambos nodos adyacentes y que tengan una relacion con el nodo final, cambiando el nodo actual, del inicial a en el que se encuentra el programa en ese entonces, y repitiendo este proceso a partir del nodo actual.
