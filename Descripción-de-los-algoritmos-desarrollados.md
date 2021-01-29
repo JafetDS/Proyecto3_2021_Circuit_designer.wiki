@@ -1,4 +1,4 @@
-## **- Dijkstra:**
+__## **- Dijkstra:**
 Este es un algoritmo el cual calcula la ruta más corta de un nodo a otro, esta ruta es la que posee el menor costo dentro del grafo. Para realizar esto se escoge un nodo inicial y un nodo a llegar, a partir del nodo inicial se compara el valor de ambos nodos adyacentes, escogiendo el que posea el menor costo de los 2, a partir de esto se cambia el nodo inicial por el en que se encuentra el algoritmo en ese entonces y se repite el proceso, manteniendo el valor del costo anterior y sumando los nuevos costos por el movimiento, todo esto hasta llegar al nodo deseado.
 
 
@@ -10,14 +10,14 @@ Se utiliza el metodo askopenfile() de la clase filedialog en tkinter para escoge
 
 En el proyecto se utilizaron 2 algoritmos de ordenamiento **Insertsot** y **Quiqsort**, el primero para ordenar las resistencias en orden descendente y el segundo para ordenarlos de manera ascendente.
 
-`def insertsort(lista):
+`
+    def insertsort(lista):
     for i in range(1,len(lista)):
         pos = i
         while pos > 0 and lista[pos-1] > lista[i]:
             pos -= 1
         lista = lista[:pos] + [lista[i]] + lista[pos:i] + lista[i+1:]
     return lista
-
 `
 
 
