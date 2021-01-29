@@ -1,0 +1,1 @@
+Para la realización de este proyecto se pretende desarrollar un software que sea capaz de permitir a un usuario de simular un circuito eléctrico compuesto por Fuentes y Resistencias con sus correspondientes valores de corriente y voltaje.
