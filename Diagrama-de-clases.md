@@ -1,1 +1,1 @@
-![Diagrama Clases Circuit Designer](https://github.com/JafetDS/Proyecto3_2021_Circuit_designer/blob/main/Diagrama%20Clases%20Proyecto%20III.png).
+![Diagrama Clases Circuit Designer](https://github.com/JafetDS/Proyecto3_2021_Circuit_designer/blob/main/Images/Diagrama%20Clases%20Proyecto%20III.png)
