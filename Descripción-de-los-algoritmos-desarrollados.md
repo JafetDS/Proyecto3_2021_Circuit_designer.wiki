@@ -20,14 +20,16 @@ En el proyecto se utilizaron 2 algoritmos de ordenamiento **Insertsot** y **Quiq
          return lista
 `
 
-`def qsaux(lista):
-    if len(lista)==1 or len(lista)==0:
-        return lista
-    else:
-        pivote = lista[-1]
-        menores = [x for x in lista[:-1] if x < pivote]
-        mayores = [x for x in lista[:-1] if x >= pivote]
-        return qsaux(menores) + [pivote] + qsaux(mayores)
+`
+
+    def qsaux(lista):
+        if len(lista)==1 or len(lista)==0:
+            return lista
+        else:
+            pivote = lista[-1]
+            menores = [x for x in lista[:-1] if x < pivote]
+            mayores = [x for x in lista[:-1] if x >= pivote]
+            return qsaux(menores) + [pivote] + qsaux(mayores)
 
 `
 
