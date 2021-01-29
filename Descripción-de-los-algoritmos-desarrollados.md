@@ -12,12 +12,12 @@ En el proyecto se utilizaron 2 algoritmos de ordenamiento **Insertsot** y **Quiq
 
 `
     def insertsort(lista):
-    for i in range(1,len(lista)):
-        pos = i
-        while pos > 0 and lista[pos-1] > lista[i]:
-            pos -= 1
-        lista = lista[:pos] + [lista[i]] + lista[pos:i] + lista[i+1:]
-    return lista
+        for i in range(1,len(lista)):
+            pos = i
+            while pos > 0 and lista[pos-1] > lista[i]:
+                 pos -= 1
+            lista = lista[:pos] + [lista[i]] + lista[pos:i] + lista[i+1:]
+         return lista
 `
 
 
