@@ -5,3 +5,20 @@ Este es un algoritmo el cual calcula la ruta más corta de un nodo a otro, esta 
 ## **- Lectura de Netlist File:** 
 Se utiliza el metodo askopenfile() de la clase filedialog en tkinter para escoger un archivo exclusivamente de tipo .cir . Eso debido a que ese es el tipo que utiliza LTSpice para los archivos Netlist. A este se le aplica el comando readlines() para convertirlo en un iterable. Una vez convertido en un iterable se procede a leer cada fila, la cuales tienen el formato: "nombre conector_a conector_b valor coordenada_x coordenada_y". Se utilizan esos datos para crear un grafo en un diccionario, el cual se traduce en un objeto grafo. Los datos de nombre y valor son utilizados para graficar los elementos electrónicos correctamente en la ventana del diseñador de circuitos
 
+
+## **- Algoritmos de Ordenamiento:** 
+
+En el proyecto se utilizaron 2 algoritmos de ordenamiento **Insertsot** y **Quiqsort**, el primero para ordenar las resistencias en orden descendente y el segundo para ordenarlos de manera ascendente.
+
+`
+def insertsort(lista):
+    for i in range(1,len(lista)):
+        pos = i
+        while pos > 0 and lista[pos-1] > lista[i]:
+            pos -= 1
+        lista = lista[:pos] + [lista[i]] + lista[pos:i] + lista[i+1:]
+    return lista.reverse()
+
+`
+
+
